@@ -1,12 +1,10 @@
 import TestFlows
 
-enum CaptureFlowSuite: TestFlowRegistry {
-    static let title = "Capture"
-
-    static let flows: [TestFlow] = [
+enum CaptureFlowSuite {
+    static let suite = TestSuite("capture", title: "Capture", tests: [
         configurationFlow,
         audioBufferRecordingFlow,
         deviceProviderFlow,
         notificationFlow,
-    ]
+    ])
 }

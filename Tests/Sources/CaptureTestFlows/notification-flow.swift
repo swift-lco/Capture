@@ -3,8 +3,8 @@ import Foundation
 import TestFlows
 
 extension CaptureFlowSuite {
-    static var notificationFlow: TestFlow {
-        TestFlow(
+    static var notificationFlow: Test {
+        Test(
             "notification",
             tags: [
                 "notification",

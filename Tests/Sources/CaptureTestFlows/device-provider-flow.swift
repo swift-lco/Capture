@@ -3,8 +3,8 @@ import Foundation
 import TestFlows
 
 extension CaptureFlowSuite {
-    static var deviceProviderFlow: TestFlow {
-        TestFlow(
+    static var deviceProviderFlow: Test {
+        Test(
             "device-provider",
             tags: [
                 "devices",

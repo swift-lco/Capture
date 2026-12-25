@@ -4,8 +4,8 @@ import MediaCore
 import TestFlows
 
 extension CaptureFlowSuite {
-    static var configurationFlow: TestFlow {
-        TestFlow(
+    static var configurationFlow: Test {
+        Test(
             "configuration",
             tags: [
                 "model",

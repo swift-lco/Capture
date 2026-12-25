@@ -4,8 +4,8 @@ import MediaCore
 import TestFlows
 
 extension CaptureFlowSuite {
-    static var audioBufferRecordingFlow: TestFlow {
-        TestFlow(
+    static var audioBufferRecordingFlow: Test {
+        Test(
             "audio-buffer-recording",
             tags: [
                 "audio",
